@@ -25,7 +25,7 @@ jobs:
         run: |
           mkdir -p _site
           unzip -q atlas-pages-release.zip -d _site
-          cp lingchen-brand-preview.mp4 yunhe-brand-preview.mp4 _site/assets/
+          cp lingchen-brand-preview.mp4 yunhe-brand-preview.mp4 loop-brand-preview.mp4 _site/assets/
           test -f _site/index.html
           test -f _site/assets/social-cover.jpg
       - name: Upload artifact
